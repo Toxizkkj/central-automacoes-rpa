@@ -149,7 +149,6 @@ def preencher_autocomplete_com_cadastro(page, seletor_input, seletor_btn_mais, v
         page.locator("#itemExtraOverlay > div > div.item-extra-footer > button.btn.btn-primary.btn-sm").click()
         page.wait_for_timeout(600) 
         
-        # 1. Trata o popup de sucesso "OK" se o sistema jogar na tela
         try:
             btn_ok_extra = page.locator('.swal2-confirm, button:has-text("OK")').first
             if btn_ok_extra.is_visible(timeout=500):
@@ -157,7 +156,6 @@ def preencher_autocomplete_com_cadastro(page, seletor_input, seletor_btn_mais, v
                 page.wait_for_timeout(300)
         except: pass
         
-        # 2. Clica orgânicamente no "X" ou aperta "ESC" para sair da tela de cadastro de item
         try:
             if page.locator("#itemExtraOverlay").is_visible():
                 btn_fechar_x = page.locator("#itemExtraOverlay .close, #itemExtraOverlay button.close, #itemExtraOverlay button:has-text('×')").first
@@ -254,7 +252,7 @@ def executar_bot_cardapios(texto_bruto, pdf_path, log_callback, url, usuario, se
             return
 
         if modo_apagar_cardapios:
-            page.click("#cadastro-submenu > li:nth-child(9) > a > span", timeout=3000) 
+            page.click("#cadastro-submenu > li:nth-child(9) > a", timeout=3000) 
             page.wait_for_load_state("networkidle")
             log_callback("Iniciando MODO DE EXCLUSÃO DE CARDÁPIOS EM MASSA...")
             apagadas = 0
@@ -322,17 +320,22 @@ def executar_bot_cardapios(texto_bruto, pdf_path, log_callback, url, usuario, se
                         if btn_ok.is_visible(timeout=500): btn_ok.click()
                     except: pass
                     
+                    page.wait_for_load_state("networkidle")
                     page.wait_for_timeout(300)
         except Exception as e:
             log_callback(f"Aviso na checagem de dietas: {e}")
 
-        page.evaluate("() => { document.querySelectorAll('.modal-overlay, .modal-backdrop, #modalOverlay').forEach(el => el.style.display = 'none'); }")
-        page.wait_for_timeout(300)
+        # Proteção contra "Execution context was destroyed" caso a página recarregue
+        try:
+            page.wait_for_load_state("networkidle")
+            page.evaluate("() => { document.querySelectorAll('.modal-overlay, .modal-backdrop, #modalOverlay').forEach(el => el.style.display = 'none'); }")
+        except Exception:
+            pass
+        page.wait_for_timeout(400)
 
         log_callback("FASE 2: Iniciando cadastro dos Cardápios...")
-        page.click("#cadastro-submenu > li:nth-child(9) > a > span", timeout=10000) 
-        page.wait_for_load_state("networkidle")
-        page.wait_for_selector("#buscaDieta", state="visible", timeout=15000)
+        page.click("#cadastro-submenu > li:nth-child(9) > a", no_wait_after=True)
+        page.wait_for_selector("#buscaDieta", state="visible", timeout=45000)
         page.wait_for_timeout(1000)
             
         seletores_tabs = {
@@ -504,7 +507,7 @@ def executar_bot_cardapios(texto_bruto, pdf_path, log_callback, url, usuario, se
             page.wait_for_timeout(600)
             
             try:
-                page.click("#cadastro-submenu > li:nth-child(9) > a > span", timeout=10000) 
+                page.click("#cadastro-submenu > li:nth-child(9) > a", timeout=10000) 
                 page.wait_for_load_state("networkidle")
                 page.wait_for_selector("#buscaDieta", state="visible", timeout=15000)
                 page.wait_for_timeout(1000)

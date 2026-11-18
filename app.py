@@ -1,6 +1,8 @@
 import os
 import sys
 import threading
+import subprocess
+from datetime import datetime
 import customtkinter as ctk
 from PIL import Image, ImageDraw
 from customtkinter import filedialog
@@ -55,8 +57,8 @@ EXEMPLOS_FORMATO = {
         "Monitor - 7575 - AOC -"
     ),
     "Cadastro de Cardápios (Nutrição)": (
-        "Para este módulo, clique no botão 'Selecionar Arquivo PDF'\n"
-        "e escolha o cardápio oficial para o robô processar."
+        "Clique em 'Selecionar Arquivos PDF' (pode selecionar vários de uma vez).\n"
+        "O robô processará todos em fila e salvará o progresso na pasta de logs."
     )
 }
 
@@ -85,7 +87,15 @@ class CentralAutomacaoApp(ctk.CTk):
         self.minsize(850, 750)
         self.configure(fg_color=COR_BRANCO_PURO)
         self.URL_SISTEMA = "http://192.168.0.253"
-        self.caminho_pdf_selecionado = None
+        
+        self.caminhos_pdfs_selecionados = []
+        self.arquivo_log_atual = None
+        
+        # Cria pasta 'logs' no mesmo diretório do executável/script
+        base_dir = os.path.dirname(os.path.abspath(sys.argv[0])) if hasattr(sys, '_MEIPASS') else os.path.abspath(".")
+        self.pasta_logs = os.path.join(base_dir, "logs")
+        os.makedirs(self.pasta_logs, exist_ok=True)
+        
         self.criar_widgets()
 
     def criar_widgets(self):
@@ -169,12 +179,12 @@ class CentralAutomacaoApp(ctk.CTk):
         self.lbl_exemplo.pack(fill="x", padx=10, pady=6)
 
         self.frame_pdf = ctk.CTkFrame(self.frame_dados, fg_color="transparent")
-        self.btn_selecionar_pdf = ctk.CTkButton(self.frame_pdf, text="📄 Selecionar Arquivo PDF", font=ctk.CTkFont(size=14, weight="bold"), fg_color=COR_TEAL_MENU, hover_color="#115E59", height=40, command=self.selecionar_pdf)
+        self.btn_selecionar_pdf = ctk.CTkButton(self.frame_pdf, text="📄 Selecionar Arquivos PDF (1 ou mais)", font=ctk.CTkFont(size=14, weight="bold"), fg_color=COR_TEAL_MENU, hover_color="#115E59", height=40, command=self.selecionar_pdfs)
         self.btn_selecionar_pdf.pack(fill="x", padx=15, pady=(0, 5))
-        self.lbl_pdf_selecionado = ctk.CTkLabel(self.frame_pdf, text="Nenhum arquivo selecionado.", font=ctk.CTkFont(size=11), text_color=COR_TEXTO_MUTED)
+        self.lbl_pdf_selecionado = ctk.CTkLabel(self.frame_pdf, text="Nenhum arquivo selecionado.", font=ctk.CTkFont(size=11), text_color=COR_TEXTO_MUTED, justify="left")
         self.lbl_pdf_selecionado.pack(anchor="w", padx=20, pady=(0, 10))
 
-        self.txt_entrada = ctk.CTkTextbox(self.frame_dados, height=125, font=ctk.CTkFont(family="Consolas", size=12), fg_color=COR_INPUT_BG, border_color=COR_BORDA, border_width=1, text_color=COR_TEXTO_PADRAO)
+        self.txt_entrada = ctk.CTkTextbox(self.frame_dados, height=115, font=ctk.CTkFont(family="Consolas", size=12), fg_color=COR_INPUT_BG, border_color=COR_BORDA, border_width=1, text_color=COR_TEXTO_PADRAO)
         self.txt_entrada.pack(fill="x", padx=15, pady=(0, 12))
 
         self.btn_iniciar = ctk.CTkButton(self, text="▶ Iniciar Cadastro Automático", font=ctk.CTkFont(size=15, weight="bold"), text_color="#FFFFFF", fg_color=COR_AZUL_BOTAO, hover_color=COR_AZUL_HOVER, height=42, corner_radius=8, command=self.iniciar_em_segundo_plano)
@@ -182,16 +192,35 @@ class CentralAutomacaoApp(ctk.CTk):
 
         self.frame_logs = ctk.CTkFrame(self, fg_color=COR_CARD_BG, border_color=COR_BORDA, border_width=1, corner_radius=12)
         self.frame_logs.pack(fill="both", expand=True, padx=25, pady=(0, 15))
-        self.lbl_log = ctk.CTkLabel(self.frame_logs, text="Progresso da Execução:", font=ctk.CTkFont(size=13, weight="bold"), text_color=COR_TEXTO_TITULO)
-        self.lbl_log.pack(anchor="w", padx=15, pady=(10, 4))
+        
+        self.frame_log_header = ctk.CTkFrame(self.frame_logs, fg_color="transparent")
+        self.frame_log_header.pack(fill="x", padx=15, pady=(10, 4))
+        
+        self.lbl_log = ctk.CTkLabel(self.frame_log_header, text="Progresso da Execução:", font=ctk.CTkFont(size=13, weight="bold"), text_color=COR_TEXTO_TITULO)
+        self.lbl_log.pack(side="left")
+        
+        self.btn_abrir_logs = ctk.CTkButton(self.frame_log_header, text="📂 Abrir Pasta de Logs", font=ctk.CTkFont(size=11, weight="bold"), fg_color="#E2E8F0", hover_color="#CBD5E1", text_color=COR_TEXTO_TITULO, height=26, width=130, command=self.abrir_pasta_logs)
+        self.btn_abrir_logs.pack(side="right")
+
         self.txt_log = ctk.CTkTextbox(self.frame_logs, height=110, font=ctk.CTkFont(family="Consolas", size=11), fg_color=COR_INPUT_BG, border_color=COR_BORDA, border_width=1, text_color="#0369A1", state="disabled")
         self.txt_log.pack(fill="both", expand=True, padx=15, pady=(0, 12))
 
-    def selecionar_pdf(self):
-        caminho = filedialog.askopenfilename(title="Selecione o PDF do Cardápio", filetypes=[("Arquivos PDF", "*.pdf")])
-        if caminho:
-            self.caminho_pdf_selecionado = caminho
-            self.lbl_pdf_selecionado.configure(text=f"Selecionado: {os.path.basename(caminho)}", text_color="#059669")
+    def abrir_pasta_logs(self):
+        if os.path.exists(self.pasta_logs):
+            if sys.platform == "win32":
+                os.startfile(self.pasta_logs)
+            else:
+                subprocess.Popen(["xdg-open", self.pasta_logs])
+
+    def selecionar_pdfs(self):
+        caminhos = filedialog.askopenfilenames(title="Selecione os PDFs dos Cardápios", filetypes=[("Arquivos PDF", "*.pdf")])
+        if caminhos:
+            self.caminhos_pdfs_selecionados = list(caminhos)
+            qtd = len(self.caminhos_pdfs_selecionados)
+            nomes = ", ".join([os.path.basename(c) for c in self.caminhos_pdfs_selecionados])
+            if len(nomes) > 95:
+                nomes = nomes[:92] + "..."
+            self.lbl_pdf_selecionado.configure(text=f"{qtd} arquivo(s) na fila: {nomes}", text_color="#059669")
 
     def ao_trocar_robo(self, escolha):
         if escolha == "Cadastro de Cardápios (Nutrição)":
@@ -199,7 +228,7 @@ class CentralAutomacaoApp(ctk.CTk):
             self.frame_col_nutricao.pack(side="left", expand=True, fill="x", padx=(5, 0))
             self.frame_pdf.pack(fill="x", expand=True)
             self.txt_entrada.pack(fill="x", padx=15, pady=(0, 12))
-        else: # Patrimônio
+        else:
             self.frame_col_nutricao.pack_forget()
             self.frame_col_patrimonio.pack(side="left", expand=True, fill="x", padx=(5, 5))
             self.frame_pdf.pack_forget()
@@ -208,11 +237,33 @@ class CentralAutomacaoApp(ctk.CTk):
         if escolha in EXEMPLOS_FORMATO:
             self.lbl_exemplo.configure(text=EXEMPLOS_FORMATO[escolha])
 
+    def iniciar_novo_arquivo_log(self, robo_nome):
+        timestamp = datetime.now().strftime("%Y-%m-%d_%H-%M-%S")
+        prefixo = "cardapios" if "Cardápios" in robo_nome else "patrimonio"
+        nome_arquivo = f"log_{prefixo}_{timestamp}.txt"
+        self.arquivo_log_atual = os.path.join(self.pasta_logs, nome_arquivo)
+        with open(self.arquivo_log_atual, "w", encoding="utf-8") as f:
+            f.write(f"=== INÍCIO DA EXECUÇÃO: {datetime.now().strftime('%d/%m/%Y %H:%M:%S')} ===\n")
+            f.write(f"Módulo: {robo_nome}\n")
+            f.write("=" * 55 + "\n\n")
+
     def adicionar_log(self, mensagem):
+        hora_atual = datetime.now().strftime("%H:%M:%S")
+        linha_formatada = f"[{hora_atual}] {mensagem}"
+        
+        # 1. Atualiza na tela do app
         self.txt_log.configure(state="normal")
-        self.txt_log.insert("end", f"{mensagem}\n")
+        self.txt_log.insert("end", f"{linha_formatada}\n")
         self.txt_log.see("end")
         self.txt_log.configure(state="disabled")
+        
+        # 2. Grava imediatamente no arquivo .txt (garante que nada se perca se der erro)
+        if self.arquivo_log_atual:
+            try:
+                with open(self.arquivo_log_atual, "a", encoding="utf-8") as f:
+                    f.write(f"{linha_formatada}\n")
+            except Exception:
+                pass
 
     def iniciar_em_segundo_plano(self):
         usuario = self.txt_usuario.get().strip()
@@ -228,14 +279,16 @@ class CentralAutomacaoApp(ctk.CTk):
             return
 
         if robo_selecionado == "Cadastro de Cardápios (Nutrição)":
-            if not texto.lower().startswith("apagar card") and not self.caminho_pdf_selecionado:
-                self.adicionar_log("- Selecione o arquivo PDF do cardápio antes de iniciar o cadastro.")
+            if not texto.lower().startswith("apagar card") and not self.caminhos_pdfs_selecionados:
+                self.adicionar_log("- Selecione pelo menos um arquivo PDF antes de iniciar o cadastro.")
                 return
         else:
             if not texto:
                 self.adicionar_log("- Cole os dados na caixa de texto antes de iniciar.")
                 return
 
+        self.iniciar_novo_arquivo_log(robo_selecionado)
+        self.adicionar_log(f"Arquivo de log criado em: {os.path.basename(self.arquivo_log_atual)}")
         self.btn_iniciar.configure(state="disabled", text="- Executando...")
 
         def tarefa():
@@ -243,7 +296,7 @@ class CentralAutomacaoApp(ctk.CTk):
                 if robo_selecionado == "Cadastro de Patrimônio (Equipamentos)":
                     executar_bot_patrimonio(texto, self.adicionar_log, self.URL_SISTEMA, usuario, senha, unidade, tipo_equipamento_selecionado=tipo_equipamento)
                 elif robo_selecionado == "Cadastro de Cardápios (Nutrição)":
-                    executar_bot_cardapios(texto, self.caminho_pdf_selecionado, self.adicionar_log, self.URL_SISTEMA, usuario, senha, categoria_selecionada=categoria_dieta)
+                    executar_bot_cardapios(texto, self.caminhos_pdfs_selecionados, self.adicionar_log, self.URL_SISTEMA, usuario, senha, categoria_selecionada=categoria_dieta)
             except ValueError as ve:
                 self.adicionar_log(f"- Erro: {ve}")
             except Exception as e:
