@@ -1,0 +1,12 @@
+=== INÍCIO DA EXECUÇÃO: 26/11/2026 08:53:43 ===
+Módulo: Cadastro de Enfermarias e Leitos (Nutrição)
+=======================================================
+
+[08:53:43] Arquivo de log criado em: log_enfermarias_leitos_2026-11-26_08-53-43.txt
+[08:53:44] - Planilha lida: 69 enfermarias e 67 enfermarias com leitos.
+[08:53:45] Efetuando login no sistema...
+[08:53:50] FASE 1: Acessando Cadastro de Enfermarias...
+[08:53:51]  > Enfermaria [401] já existe na lista. Pulando.
+[08:54:19]  > Enfermaria [402] já cadastrada ou bloqueada. Clicando em Cancelar...
+[08:54:19]  - Erro ao cadastrar enfermaria [402]: Page.wait_for_selector: Target page, context or browser has been closed
+[08:54:19] - Erro durante a execução: Page.evaluate: Target page, context or browser has been closed

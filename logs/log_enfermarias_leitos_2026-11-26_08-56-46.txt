@@ -1,0 +1,11 @@
+=== INÍCIO DA EXECUÇÃO: 26/11/2026 08:56:46 ===
+Módulo: Cadastro de Enfermarias e Leitos (Nutrição)
+=======================================================
+
+[08:56:46] Arquivo de log criado em: log_enfermarias_leitos_2026-11-26_08-56-46.txt
+[08:56:46] - Planilha lida: 69 enfermarias e 67 enfermarias com leitos.
+[08:56:47] Efetuando login no sistema...
+[08:56:51] - Erro durante a execução: Page.goto: Target page, context or browser has been closed
+Call log:
+  - navigating to "http://192.168.0.253/", waiting until "load"
+

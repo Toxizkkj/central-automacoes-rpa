@@ -1,10 +1,21 @@
 import re
 import time
+import unicodedata
 from playwright.sync_api import sync_playwright
 
 # -------------------------------------------------------------------------
 # FUNCOES AUXILIARES DE NAVEGACAO E FORMULARIO
 # -------------------------------------------------------------------------
+
+def normalizar_texto(texto):
+    if not texto:
+        return ""
+    sem_acento = "".join(
+        c for c in unicodedata.normalize("NFD", str(texto))
+        if unicodedata.category(c) != "Mn"
+    )
+    return re.sub(r"\s+", " ", sem_acento).strip().lower()
+
 
 def clicar_texto(page, texto, timeout=3000):
     localizadores = [
@@ -52,7 +63,7 @@ def fechar_modal_equipamento(page):
         pass
 
     page.keyboard.press("Escape")
-    page.wait_for_timeout(300)
+    page.wait_for_timeout(250)
 
     page.evaluate(r"""() => {
         const modais = document.querySelectorAll('.modal.show, #modalNovoEq, #modalEquipamento, .modal-overlay');
@@ -64,7 +75,7 @@ def fechar_modal_equipamento(page):
         backdrops.forEach(b => b.remove());
         document.body.classList.remove('modal-open');
     }""")
-    page.wait_for_timeout(200)
+    page.wait_for_timeout(150)
 
 
 def preencher_dentro_do_modal(page, rotulo, valor):
@@ -117,6 +128,8 @@ def selecionar_dentro_do_modal_js(page, rotulo, texto_opcao):
         tipo = "setor"
     elif "tipo" in rotulo_lower:
         tipo = "tipo"
+    elif "prazo" in rotulo_lower:
+        tipo = "prazo"
     else:
         tipo = "local"
 
@@ -133,7 +146,9 @@ def selecionar_dentro_do_modal_js(page, rotulo, texto_opcao):
         if (tipo === 'setor') {
             sel = modal.querySelector('#eq_setor, select[name*="setor"]');
         } else if (tipo === 'tipo') {
-            sel = modal.querySelector('#eq_tip, select[name*="tip"]');
+            sel = modal.querySelector('#eq_tipo, #eq_tip, select[name*="tip"]');
+        } else if (tipo === 'prazo') {
+            sel = modal.querySelector('#eq_prazo, select[name*="prazo"]');
         } else {
             sel = modal.querySelector('#eq_local, select[name*="local"], select[name*="cliente"]');
         }
@@ -142,7 +157,7 @@ def selecionar_dentro_do_modal_js(page, rotulo, texto_opcao):
 
         const termoAlvo = norm(textoOpcao);
         let encontrou = false;
-        
+
         for (let o of sel.options) {
             const txt = norm(o.text);
             if (txt === termoAlvo) {
@@ -162,6 +177,29 @@ def selecionar_dentro_do_modal_js(page, rotulo, texto_opcao):
         }
         return false;
     }""", {"tipo": tipo, "textoOpcao": str(texto_opcao)})
+
+
+def ler_dados_modal_edicao(page):
+    """Lê o texto selecionado em #eq_tipo, #eq_local e #eq_prazo dentro do modal ativo."""
+    return page.evaluate(r"""() => {
+        const modal = document.querySelector('#modalEquipamento:not([style*="display: none"]), #modalNovoEq:not([style*="display: none"]), .modal-overlay:not([style*="display: none"])') || document;
+        const selTipo = modal.querySelector('#eq_tipo, #eq_tip, select[name*="tip"]');
+        const selLocal = modal.querySelector('#eq_local, select[name*="local"], select[name*="cliente"]');
+        const selPrazo = modal.querySelector('#eq_prazo, select[name*="prazo"]');
+        const inpCodigo = modal.querySelector('#eq_codigo, input[name*="codigo"]');
+
+        const getTxt = (sel) => {
+            if (!sel || sel.selectedIndex < 0) return "";
+            return (sel.options[sel.selectedIndex].text || "").trim();
+        };
+
+        return {
+            codigo: inpCodigo ? (inpCodigo.value || "").trim() : "",
+            tipo: getTxt(selTipo),
+            local: getTxt(selLocal),
+            prazo: getTxt(selPrazo)
+        };
+    }""")
 
 
 def verificar_se_setor_existe(page, setor_nome):
@@ -188,13 +226,13 @@ def cadastrar_novo_setor(page, setor_nome, log_callback):
         page.click("#btnNovoSetorEq")
     except Exception:
         clicar_texto(page, "Novo Setor")
-    
+
     page.wait_for_timeout(400)
     page.fill("#setorNome", setor_nome)
     page.wait_for_timeout(300)
     page.click("#modalSetor > div.tec-modal-foot > button.btn.btn-success.tec-btn-sm")
     page.wait_for_timeout(600)
-    
+
     page.click("#modalListaSetores > div.tec-modal-foot > button")
     page.wait_for_timeout(500)
 
@@ -214,7 +252,7 @@ def salvar_modal_ativo(page):
             if (btn) btn.click();
         }
     }""")
-    page.wait_for_timeout(800)
+    page.wait_for_timeout(700)
 
 
 # -------------------------------------------------------------------------
@@ -223,20 +261,16 @@ def salvar_modal_ativo(page):
 
 def executar_bot_patrimonio(texto_bruto, log_callback, url, usuario, senha, unidade_selecionada, tipo_equipamento_selecionado="Equipamento de TI"):
     texto_bruto = texto_bruto.strip()
-    
-    # ---------------------------------------------------------
-    # VERIFICACAO DO COMANDO DE EDICAO EM MASSA
-    # ---------------------------------------------------------
-    modo_edicao_massa = False
-    if texto_bruto.lower().startswith("editar equi"):
-        modo_edicao_massa = True
+    cmd_lower = texto_bruto.lower()
 
-    # Parseamento normal se nao for edicao em massa
+    modo_edicao_massa = cmd_lower.startswith("editar equi")
+    modo_atualizar_prazos = cmd_lower.startswith("atualizar prazo") or cmd_lower.startswith("editar prazo")
+
     linhas = texto_bruto.splitlines()
     setor_atual = None
     equipamentos = []
 
-    if not modo_edicao_massa:
+    if not modo_edicao_massa and not modo_atualizar_prazos:
         for linha in linhas:
             texto = linha.strip()
             if not texto:
@@ -294,7 +328,7 @@ def executar_bot_patrimonio(texto_bruto, log_callback, url, usuario, senha, unid
 
         log_callback("Efetuando login...")
         page.goto(url)
-        
+
         page.fill('input[type="email"], input[name="email"], #email', usuario)
         page.fill('input[type="password"], input[name="password"], #senha', senha)
         page.click("button:has-text('Entrar'), button[type='submit'], body > div.login-container > div > form > button")
@@ -307,7 +341,7 @@ def executar_bot_patrimonio(texto_bruto, log_callback, url, usuario, senha, unid
                 card_chamados.click()
                 page.wait_for_load_state("networkidle")
         except Exception:
-            pass 
+            pass
 
         try:
             page.wait_for_selector("body > section > div > a.system-link.chamados, a.chamados, .system-link", timeout=4000)
@@ -331,66 +365,154 @@ def executar_bot_patrimonio(texto_bruto, log_callback, url, usuario, senha, unid
         except Exception:
             pass
 
+        # Clica no menu Equipamentos usando o seletor novo (#appSidebar > ul > li:nth-child(7) > a) com fallback
         try:
-            clicar_texto(page, "Equipamentos", timeout=4000)
+            menu_eq = page.locator("#appSidebar > ul > li:nth-child(7) > a").first
+            if menu_eq.is_visible(timeout=3000):
+                menu_eq.click()
+            else:
+                clicar_texto(page, "Equipamentos", timeout=4000)
         except Exception:
             page.locator('a:has-text("Equipamentos"), span:has-text("Equipamentos")').first.click()
-        page.wait_for_load_state("domcontentloaded")
+
+        page.wait_for_load_state("networkidle")
         page.wait_for_timeout(800)
 
         # ---------------------------------------------------------
-        # FLUXO DE EDICAO EM MASSA (MACRO)
+        # FLUXO 1: ATUALIZACAO DE PRAZOS (TI -> MATRIZ 4h / OUTROS 24h)
+        # ---------------------------------------------------------
+        if modo_atualizar_prazos:
+            log_callback("Iniciando ATUALIZAÇÃO DE PRAZOS (Equipamentos de TI)...")
+            page.wait_for_selector("#tabelaEquipamentos tbody tr", state="visible", timeout=15000)
+            page.wait_for_timeout(600)
+
+            linhas_tabela = page.locator("#tabelaEquipamentos tbody tr")
+            total = linhas_tabela.count()
+            log_callback(f"Total de equipamentos encontrados na tabela: {total}")
+
+            atualizados = 0
+            ignorados_manutencao = 0
+
+            for i in range(total):
+                try:
+                    page.wait_for_load_state("networkidle")
+                    linha_atual = page.locator("#tabelaEquipamentos tbody tr").nth(i)
+                    btn_editar = linha_atual.locator("td.acoes-cell.no-print > button.btn.btn-sm.btn-editar-link.btn-editar-eq").first
+
+                    if not btn_editar.is_visible(timeout=2000):
+                        continue
+
+                    btn_editar.scroll_into_view_if_needed()
+                    btn_editar.click(timeout=4000)
+
+                    page.wait_for_selector("#eq_tipo", state="visible", timeout=5000)
+                    page.wait_for_timeout(150)
+
+                    dados = ler_dados_modal_edicao(page)
+                    tipo_norm = normalizar_texto(dados["tipo"])
+                    local_norm = normalizar_texto(dados["local"])
+                    cod_eq = dados["codigo"] or f"Linha {i+1}"
+
+                    # Se nao for Equipamento de TI (ex: manutencao), fecha direto sem editar nada
+                    if tipo_norm != "equipamento de ti":
+                        ignorados_manutencao += 1
+                        page.click("#btnFecharEq", timeout=3000)
+                        page.wait_for_selector("#eq_tipo", state="hidden", timeout=3000)
+                        continue
+
+                    # Define prazo conforme Local / Cliente
+                    if local_norm == "sao geraldo (matriz)":
+                        prazo_alvo = "4 horas"
+                    else:
+                        prazo_alvo = "24 horas"
+
+                    # Se ja estiver com o prazo correto, apenas fecha sem precisar gravar
+                    if normalizar_texto(dados["prazo"]) == normalizar_texto(prazo_alvo):
+                        page.click("#btnFecharEq", timeout=3000)
+                        page.wait_for_selector("#eq_tipo", state="hidden", timeout=3000)
+                        continue
+
+                    selecionar_dentro_do_modal_js(page, "prazo", prazo_alvo)
+                    page.wait_for_timeout(120)
+
+                    page.click("#btnGravarEq", timeout=4000)
+                    page.wait_for_timeout(400)
+                    page.wait_for_load_state("networkidle")
+
+                    if page.locator("#eq_tipo").is_visible():
+                        page.click("#btnFecharEq", timeout=3000)
+                        page.wait_for_selector("#eq_tipo", state="hidden", timeout=3000)
+
+                    atualizados += 1
+                    log_callback(f"[{i+1}/{total}] Cod [{cod_eq}] | Local: {dados['local']} -> Prazo definido: {prazo_alvo}")
+
+                except Exception as e:
+                    erro_msg = str(e)
+                    if "closed" in erro_msg.lower():
+                        log_callback("- Execução interrompida: navegador fechado.")
+                        break
+                    log_callback(f"- Erro na linha {i+1}: {erro_msg.splitlines()[0]}")
+                    fechar_modal_equipamento(page)
+
+            log_callback(f"- Concluído! {atualizados} equipamentos de TI atualizados ({ignorados_manutencao} de manutenção ignorados).")
+            try:
+                browser.close()
+            except Exception:
+                pass
+            return
+
+        # ---------------------------------------------------------
+        # FLUXO 2: EDICAO EM MASSA DE TIPO (MACRO ANTIGA)
         # ---------------------------------------------------------
         if modo_edicao_massa:
             log_callback("Iniciando MODO DE EDIÇÃO EM MASSA (Correção de Tipo de Equipamento)...")
-            
+
             page.wait_for_selector('#tabelaEquipamentos tbody tr, table tbody tr', timeout=5000)
             page.wait_for_timeout(1000)
 
             linhas = page.locator('#tabelaEquipamentos tbody tr, table tbody tr')
             total = linhas.count()
             log_callback(f"Total de registros identificados na tela: {total}")
-            
+
             termos_ti = [
-                "notebook", "desktop", "no break", "nobreak", "impressora", 
-                "monitor", "roteador", "switch", "televisão", "televisao", 
+                "notebook", "desktop", "no break", "nobreak", "impressora",
+                "monitor", "roteador", "switch", "televisão", "televisao",
                 "tv", "etiquetadora", "loadbalance", "estabilizador"
             ]
-            
+
             editados_massa = 0
             for i in range(total):
                 linha = linhas.nth(i)
                 nome_texto = linha.inner_text().lower()
-                
+
                 is_ti = any(termo in nome_texto for termo in termos_ti)
                 tipo_alvo = "Equipamento de TI" if is_ti else "Equipamento da manutenção de nutrição"
-                
-                # Clica EXATAMENTE no botao com a classe .btn-editar-eq dentro da celula de acoes
+
                 btn_editar = linha.locator('td.acoes-cell button.btn-editar-eq').first
                 try:
                     btn_editar.click(force=True)
                 except Exception:
                     continue
-                
+
                 page.wait_for_selector('#modalEquipamento, #modalNovoEq', state="attached", timeout=4000)
                 page.wait_for_timeout(400)
-                
+
                 selecionar_dentro_do_modal_js(page, "tipo", tipo_alvo)
                 page.wait_for_timeout(300)
-                
+
                 salvar_modal_ativo(page)
                 page.wait_for_timeout(600)
-                
+
                 editados_massa += 1
                 if editados_massa % 5 == 0:
                     log_callback(f"Progresso: {editados_massa}/{total} concluídos...")
-                
+
             log_callback(f"Edição em massa finalizada. {editados_massa} itens ajustados.")
             browser.close()
             return
-        
+
         # ---------------------------------------------------------
-        # FLUXO DE INSERCAO NORMAL
+        # FLUXO 3: INSERCAO NORMAL
         # ---------------------------------------------------------
         cadastrados = 0
         editados = 0
@@ -400,7 +522,7 @@ def executar_bot_patrimonio(texto_bruto, log_callback, url, usuario, senha, unid
             dialog_duplicado["mensagem"] = ""
 
             log_callback(f"[{idx}/{len(equipamentos)}] Processando: {item['nome']} (Cod: {item['codigo']}) - Setor: [{item['setor']}]")
-            
+
             fechar_modal_equipamento(page)
 
             if not verificar_se_setor_existe(page, item["setor"]):
@@ -408,19 +530,17 @@ def executar_bot_patrimonio(texto_bruto, log_callback, url, usuario, senha, unid
 
             page.locator("#btnNovoEq").wait_for(state="visible", timeout=3000)
             page.locator("#btnNovoEq").click()
-            page.wait_for_timeout(1000) 
+            page.wait_for_timeout(1000)
 
-            # Preenche codigo
             preencher_dentro_do_modal(page, "Código", item["codigo"])
             page.keyboard.press("Tab")
             page.wait_for_timeout(300)
 
-            # Preenche tipo de equipamento e dispara o segundo Tab
             selecionar_dentro_do_modal_js(page, "tipo", tipo_equipamento_selecionado)
             page.wait_for_timeout(300)
-            page.keyboard.press("Tab") 
-            
-            page.wait_for_timeout(1500) 
+            page.keyboard.press("Tab")
+
+            page.wait_for_timeout(1500)
 
             alerta_customizado = page.locator('.swal2-confirm, button:has-text("OK")').first
             try:
@@ -432,7 +552,7 @@ def executar_bot_patrimonio(texto_bruto, log_callback, url, usuario, senha, unid
 
             if dialog_duplicado["ocorreu"]:
                 log_callback(f"Patrimonio '{item['codigo']}' existente detectado. Atualizando dados...")
-                page.wait_for_timeout(800) 
+                page.wait_for_timeout(800)
                 editados += 1
             else:
                 cadastrados += 1

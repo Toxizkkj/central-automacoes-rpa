@@ -1,0 +1,13 @@
+=== INÍCIO DA EXECUÇÃO: 26/11/2026 09:03:43 ===
+Módulo: Cadastro de Enfermarias e Leitos (Nutrição)
+=======================================================
+
+[09:03:43] Arquivo de log criado em: log_enfermarias_leitos_2026-11-26_09-03-43.txt
+[09:03:43] - Planilha lida: 69 enfermarias e 67 enfermarias com leitos.
+[09:03:44] Efetuando login no sistema...
+[09:03:49] FASE 1: Acessando Cadastro de Enfermarias...
+[09:03:50]  > Enfermaria [401] já existe na lista. Pulando.
+[09:03:50]  > Enfermaria [402] já existe na lista. Pulando.
+[09:03:50]  > Enfermaria [403] já existe na lista. Pulando.
+[09:03:51]  > Enfermaria cadastrada: [404]
+[09:03:51] - Erro durante a execução: Page.evaluate: Execution context was destroyed, most likely because of a navigation

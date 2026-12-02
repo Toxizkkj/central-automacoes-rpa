@@ -1,0 +1,29 @@
+=== INICIO DA EXECUCAO: 26/11/2026 10:41:34 ===
+Modulo: Cadastro de Pacientes (Nutrição)
+=======================================================
+
+[10:41:34] Arquivo de log criado em: log_pacientes_2026-11-26_10-41-34.txt
+[10:41:36] - Planilha lida: 9633 pacientes validos na fila.
+[10:41:37] Efetuando login no sistema...
+[10:41:44] Acessando Cadastro de Pacientes...
+[10:41:46] [1/9633 | Linha 2] Cadastrado: 608597
+[10:41:50] - Erro principal na linha 7 (ABALPEVA BATISTA DE SOUZA): Page.fill: Timeout 2000ms exceeded.
+[10:41:52] [3/9633 | Linha 8] Cadastrado: ABELARDO MOTTA TREPTE
+[10:41:56] - Erro principal na linha 9 (ABIACIRA MOREIRA DOS SANTOS VIEIRA): Page.fill: Timeout 2000ms exceeded.
+[10:41:57] [5/9633 | Linha 10] Cadastrado: ABILIO FRANCISCO DOS SANTOS JUNIOR
+[10:42:01] - Erro principal na linha 11 (ABIZAI SIMOES BAPTISTA): Page.fill: Timeout 2000ms exceeded.
+[10:42:03] [7/9633 | Linha 12] Cadastrado: ABNER LINO DE OLIVEIRA
+[10:42:07] - Erro principal na linha 13 (ABNER MONTEIRO): Page.fill: Timeout 2000ms exceeded.
+[10:42:08] [9/9633 | Linha 14] Cadastrado: ABRAHÃO FERREIRA SCHRAPETT
+[10:42:12] - Erro principal na linha 15 (ACIDELIA ALVES DE ARAÚJO): Page.fill: Timeout 2000ms exceeded.
+[10:42:13] [11/9633 | Linha 16] Cadastrado: ACIMELE FRANCILAINE NEVES MARIANO
+[10:42:18] - Erro principal na linha 17 (ADACILEA SILVA): Page.fill: Timeout 2000ms exceeded.
+[10:42:19] [13/9633 | Linha 18] Cadastrado: ADAILTON ANTONIO BARBOSA
+[10:42:23] - Erro principal na linha 19 (ADAILTON GALDINO DOS SANTOS): Page.fill: Timeout 2000ms exceeded.
+[10:42:24] [15/9633 | Linha 20] Cadastrado: ADAIR JOSE NUNES ROSA
+[10:42:29] - Erro principal na linha 21 (ADALBERTO LOPES): Page.fill: Timeout 2000ms exceeded.
+[10:42:30] [17/9633 | Linha 22] Cadastrado: ADALGIZA MARIA DA SILVA LINO
+[10:42:34] - Erro principal na linha 23 (ADEIR CARLOS): Page.fill: Timeout 2000ms exceeded.
+[10:42:35] [19/9633 | Linha 24] Cadastrado: ADEIR CARLOS DOS SANTOS
+[10:42:37] - Execucao interrompida: navegador fechado.
+[10:42:37] - Execucao finalizada: 10 pacientes cadastrados nesta sessao.

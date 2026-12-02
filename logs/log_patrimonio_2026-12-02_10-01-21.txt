@@ -1,0 +1,284 @@
+=== INICIO DA EXECUCAO: 02/12/2026 10:01:21 ===
+Modulo: Cadastro de Patrimônio (Equipamentos)
+=======================================================
+
+[10:01:21] Arquivo de log criado em: log_patrimonio_2026-12-02_10-01-21.txt
+[10:01:23] Efetuando login...
+[10:01:38] Iniciando ATUALIZAÇÃO DE PRAZOS (Equipamentos de TI)...
+[10:01:38] Total de equipamentos encontrados na tabela: 549
+[10:01:40] [1/549] Cod [0078] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:01:44] [6/549] Cod [0384] | Local: Hospital Federal de Ipanema -> Prazo definido: 24 horas
+[10:01:47] [8/549] Cod [0545] | Local: Hospital Estadual Tavares de Macedo (HETM) -> Prazo definido: 24 horas
+[10:01:50] [9/549] Cod [0547] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:01:53] [10/549] Cod [0551] | Local: Hospital Federal Cardoso Fontes -> Prazo definido: 24 horas
+[10:01:56] [11/549] Cod [0565] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:02:00] [12/549] Cod [0567] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:02:05] [13/549] Cod [0569] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:02:06] [14/549] Cod [0599] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:02:10] [15/549] Cod [0604] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:02:13] [16/549] Cod [0611] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:02:16] [17/549] Cod [0612] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:02:20] [18/549] Cod [0619] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:02:23] [19/549] Cod [0622] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:02:26] [20/549] Cod [0625] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:02:29] [21/549] Cod [0637] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:02:32] [22/549] Cod [0641] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:02:35] [23/549] Cod [0678] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:02:38] [24/549] Cod [0679] | Local: Hospital Federal de Ipanema -> Prazo definido: 24 horas
+[10:02:42] [25/549] Cod [0687] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:02:45] [26/549] Cod [0694] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:02:48] [27/549] Cod [0695] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:02:51] [28/549] Cod [0696] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:02:54] [29/549] Cod [0697] | Local: Hospital Federal de Ipanema -> Prazo definido: 24 horas
+[10:02:57] [30/549] Cod [0902] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:03:00] [31/549] Cod [0933] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:03:04] [33/549] Cod [2011] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:03:07] [34/549] Cod [2039] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:03:10] [36/549] Cod [2084] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:03:13] [37/549] Cod [2085] | Local: Hospital Municipal Lourenço Jorge -> Prazo definido: 24 horas
+[10:03:16] [38/549] Cod [2127] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:03:19] [39/549] Cod [2139] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:03:23] [40/549] Cod [2166] | Local: Hospital Estadual Tavares de Macedo (HETM) -> Prazo definido: 24 horas
+[10:03:26] [41/549] Cod [2332] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:03:29] [42/549] Cod [2351] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:03:31] [43/549] Cod [2357] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:03:35] [45/549] Cod [2447] | Local: Hospital Estadual Tavares de Macedo (HETM) -> Prazo definido: 24 horas
+[10:03:38] [47/549] Cod [2503] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:03:41] [48/549] Cod [2633] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:03:45] [50/549] Cod [2725] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:03:48] [51/549] Cod [2777] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:03:51] [52/549] Cod [2847] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:03:54] [53/549] Cod [2902] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:03:57] [54/549] Cod [3063] | Local: Hospital Federal de Ipanema -> Prazo definido: 24 horas
+[10:04:00] [55/549] Cod [3066] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:04:03] [56/549] Cod [3067] | Local: Hospital Federal de Bonsucesso -> Prazo definido: 24 horas
+[10:04:06] [57/549] Cod [3068] | Local: Hospital Federal de Bonsucesso -> Prazo definido: 24 horas
+[10:04:13] [69/549] Cod [3383] | Local: Hospital Federal Cardoso Fontes -> Prazo definido: 24 horas
+[10:04:20] [81/549] Cod [4040] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:04:23] [82/549] Cod [4068] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:04:28] [88/549] Cod [4263] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:04:32] [90/549] Cod [4441] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:04:35] [91/549] Cod [4454] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:04:38] [93/549] Cod [4523] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:04:41] [94/549] Cod [4536] | Local: Hospital Federal de Bonsucesso -> Prazo definido: 24 horas
+[10:04:44] [95/549] Cod [4537] | Local: Hospital Federal de Bonsucesso -> Prazo definido: 24 horas
+[10:04:47] [96/549] Cod [4540] | Local: Hospital Federal de Bonsucesso -> Prazo definido: 24 horas
+[10:04:51] [97/549] Cod [4543] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:04:54] [98/549] Cod [4553] | Local: Hospital Federal de Bonsucesso -> Prazo definido: 24 horas
+[10:04:57] [99/549] Cod [4574] | Local: Hospital Federal de Bonsucesso -> Prazo definido: 24 horas
+[10:05:00] [100/549] Cod [4576] | Local: Hospital Federal Cardoso Fontes -> Prazo definido: 24 horas
+[10:05:03] [101/549] Cod [4577] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:05:06] [102/549] Cod [4578] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:05:10] [103/549] Cod [458] | Local: Hospital Federal de Bonsucesso -> Prazo definido: 24 horas
+[10:05:13] [104/549] Cod [4580] | Local: Hospital Federal de Bonsucesso -> Prazo definido: 24 horas
+[10:05:16] [105/549] Cod [4589] | Local: Hospital Federal de Bonsucesso -> Prazo definido: 24 horas
+[10:05:19] [106/549] Cod [4598] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:05:22] [107/549] Cod [4666] | Local: Hospital Federal de Ipanema -> Prazo definido: 24 horas
+[10:05:26] [111/549] Cod [4957] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:05:29] [112/549] Cod [4961] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:05:32] [113/549] Cod [5032] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:05:35] [114/549] Cod [5051] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:05:39] [115/549] Cod [5054] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:05:42] [116/549] Cod [5063] | Local: Hospital Federal de Ipanema -> Prazo definido: 24 horas
+[10:05:45] [117/549] Cod [5075] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:05:48] [118/549] Cod [5098] | Local: Hospital Federal de Ipanema -> Prazo definido: 24 horas
+[10:05:52] [122/549] Cod [5242] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:05:56] [124/549] Cod [5572] | Local: Hospital Estadual Tavares de Macedo (HETM) -> Prazo definido: 24 horas
+[10:05:59] [125/549] Cod [5573] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:06:03] [130/549] Cod [5621] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:06:11] [143/549] Cod [5685] | Local: Hospital Estadual Tavares de Macedo (HETM) -> Prazo definido: 24 horas
+[10:06:15] [148/549] Cod [5739] | Local: UERJ -> Prazo definido: 24 horas
+[10:06:18] [149/549] Cod [582] | Local: Hospital Federal de Bonsucesso -> Prazo definido: 24 horas
+[10:06:21] [150/549] Cod [5981] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:06:24] [151/549] Cod [6001] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:06:27] [152/549] Cod [6005] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:06:31] [153/549] Cod [6007] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:06:34] [154/549] Cod [6008] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:06:37] [155/549] Cod [6011] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:06:40] [156/549] Cod [6012] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:06:43] [157/549] Cod [6013] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:06:47] [158/549] Cod [6014] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:06:50] [159/549] Cod [6016] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:06:53] [160/549] Cod [6017] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:06:55] [161/549] Cod [6021] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:06:58] [162/549] Cod [6022] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:07:02] [163/549] Cod [6023] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:07:04] [164/549] Cod [6024] | Local: Hospital Federal de Ipanema -> Prazo definido: 24 horas
+[10:07:08] [165/549] Cod [6025] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:07:11] [166/549] Cod [6026] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:07:13] [167/549] Cod [6028] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:07:17] [168/549] Cod [6029] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:07:20] [169/549] Cod [6031] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:07:23] [170/549] Cod [6032] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:07:26] [171/549] Cod [6033] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:07:29] [172/549] Cod [6034] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:07:32] [173/549] Cod [6035] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:07:35] [174/549] Cod [6037] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:07:38] [175/549] Cod [6038] | Local: Hospital Municipal Lourenço Jorge -> Prazo definido: 24 horas
+[10:07:41] [176/549] Cod [6039] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:07:44] [177/549] Cod [6040] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:07:47] [178/549] Cod [6041] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:07:50] [179/549] Cod [6042] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:07:53] [180/549] Cod [6043] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:07:57] [181/549] Cod [6044] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:08:00] [182/549] Cod [6046] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:08:05] - Erro na linha 183: Locator.click: Timeout 4000ms exceeded.
+[10:08:09] - Erro na linha 184: Locator.click: Timeout 4000ms exceeded.
+[10:08:14] - Erro na linha 185: Locator.click: Timeout 4000ms exceeded.
+[10:08:18] - Erro na linha 186: Locator.click: Timeout 4000ms exceeded.
+[10:08:23] - Erro na linha 187: Locator.click: Timeout 4000ms exceeded.
+[10:08:28] - Erro na linha 188: Locator.click: Timeout 4000ms exceeded.
+[10:08:32] - Erro na linha 189: Locator.click: Timeout 4000ms exceeded.
+[10:08:37] - Erro na linha 190: Locator.click: Timeout 4000ms exceeded.
+[10:08:41] - Erro na linha 191: Locator.click: Timeout 4000ms exceeded.
+[10:08:46] - Erro na linha 192: Locator.click: Timeout 4000ms exceeded.
+[10:08:50] - Erro na linha 193: Locator.click: Timeout 4000ms exceeded.
+[10:08:55] - Erro na linha 194: Locator.click: Timeout 4000ms exceeded.
+[10:08:59] - Erro na linha 195: Locator.click: Timeout 4000ms exceeded.
+[10:09:04] - Erro na linha 196: Locator.click: Timeout 4000ms exceeded.
+[10:09:08] - Erro na linha 197: Locator.click: Timeout 4000ms exceeded.
+[10:09:13] - Erro na linha 198: Locator.click: Timeout 4000ms exceeded.
+[10:09:18] - Erro na linha 199: Locator.click: Timeout 4000ms exceeded.
+[10:09:22] - Erro na linha 200: Locator.click: Timeout 4000ms exceeded.
+[10:09:27] - Erro na linha 201: Locator.click: Timeout 4000ms exceeded.
+[10:09:31] - Erro na linha 202: Locator.click: Timeout 4000ms exceeded.
+[10:09:36] - Erro na linha 203: Locator.click: Timeout 4000ms exceeded.
+[10:09:41] [204/549] Cod [6091] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:09:44] [205/549] Cod [6092] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:09:47] [206/549] Cod [6093] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:09:50] [207/549] Cod [6094] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:09:53] [208/549] Cod [6095] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:09:56] [209/549] Cod [6097] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:09:59] [210/549] Cod [6099] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:10:02] [212/549] Cod [6148] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:10:05] [213/549] Cod [6185] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:10:17] [236/549] Cod [6978] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:10:27] [255/549] Cod [7102] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:10:30] [256/549] Cod [7103] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:10:33] [257/549] Cod [7104] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:10:36] [258/549] Cod [7106] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:10:39] [259/549] Cod [7107] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:10:43] [260/549] Cod [7108] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:10:46] [261/549] Cod [7109] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:10:49] [262/549] Cod [7110] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:10:52] [263/549] Cod [7111] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:10:55] [264/549] Cod [7112] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:10:58] [265/549] Cod [7113] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:11:01] [266/549] Cod [7114] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:11:04] [267/549] Cod [7115] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:11:07] [268/549] Cod [7116] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:11:10] [269/549] Cod [7117] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:11:13] [270/549] Cod [7118] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:11:16] [271/549] Cod [7119] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:11:19] [272/549] Cod [7120] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:11:22] [273/549] Cod [7121] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:11:26] [274/549] Cod [7123] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:11:29] [275/549] Cod [7124] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:11:32] [276/549] Cod [7125] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:11:35] [277/549] Cod [7126] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:11:39] [278/549] Cod [7127] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:11:42] [279/549] Cod [7128] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:11:45] [280/549] Cod [7129] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:11:48] [281/549] Cod [7130] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:11:51] [283/549] Cod [7132] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:11:55] [284/549] Cod [7133] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:11:58] [285/549] Cod [7134] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:12:01] [286/549] Cod [7135] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:12:04] [287/549] Cod [7137] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:12:07] [288/549] Cod [7138] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:12:11] [290/549] Cod [7140] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:12:14] [291/549] Cod [7141] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:12:17] [292/549] Cod [7142] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:12:20] [293/549] Cod [7143] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:12:23] [294/549] Cod [7144] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:12:27] [295/549] Cod [7145] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:12:30] [296/549] Cod [7146] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:12:33] [297/549] Cod [7147] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:12:36] [299/549] Cod [7149] | Local: Hospital Federal de Bonsucesso -> Prazo definido: 24 horas
+[10:12:39] [300/549] Cod [7150] | Local: Hospital Federal de Bonsucesso -> Prazo definido: 24 horas
+[10:12:42] [301/549] Cod [7151] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:12:46] [302/549] Cod [7152] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:12:48] [303/549] Cod [7154] | Local: Hospital Federal de Bonsucesso -> Prazo definido: 24 horas
+[10:12:51] [304/549] Cod [7155] | Local: Hospital Federal de Bonsucesso -> Prazo definido: 24 horas
+[10:12:55] [305/549] Cod [7156] | Local: Hospital Federal de Bonsucesso -> Prazo definido: 24 horas
+[10:12:58] [306/549] Cod [7157] | Local: Hospital Federal de Bonsucesso -> Prazo definido: 24 horas
+[10:13:01] [307/549] Cod [7158] | Local: Hospital Federal de Bonsucesso -> Prazo definido: 24 horas
+[10:13:04] [308/549] Cod [7159] | Local: Hospital Federal de Bonsucesso -> Prazo definido: 24 horas
+[10:13:07] [309/549] Cod [7160] | Local: Hospital Federal de Bonsucesso -> Prazo definido: 24 horas
+[10:13:10] [310/549] Cod [7161] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:13:13] [311/549] Cod [7162] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:13:16] [312/549] Cod [7163] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:13:19] [313/549] Cod [7164] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:13:22] [314/549] Cod [7166] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:13:26] [315/549] Cod [7167] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:13:29] [316/549] Cod [7168] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:13:32] [317/549] Cod [7169] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:13:34] [318/549] Cod [7170] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:13:37] [319/549] Cod [7171] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:13:40] [320/549] Cod [7173] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:13:44] [322/549] Cod [7175] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:13:46] [323/549] Cod [7176] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:13:49] [324/549] Cod [7177] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:13:52] [325/549] Cod [7178] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:13:55] [326/549] Cod [7179] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:13:59] [327/549] Cod [7180] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:14:02] [328/549] Cod [7181] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:14:05] [329/549] Cod [7182] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:14:08] [330/549] Cod [7183] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:14:11] [331/549] Cod [7184] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:14:14] [332/549] Cod [7185] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:14:17] [333/549] Cod [7186] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:14:20] [334/549] Cod [7187] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:14:23] [335/549] Cod [7188] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:14:26] [336/549] Cod [7189] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:14:29] [337/549] Cod [7190] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:14:32] [338/549] Cod [7191] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:14:35] [339/549] Cod [7192] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:14:38] [340/549] Cod [7193] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:14:41] [341/549] Cod [7194] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:14:44] [342/549] Cod [7195] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:14:47] [343/549] Cod [7196] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:14:50] [344/549] Cod [7198] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:14:53] [346/549] Cod [7200] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:15:00] [357/549] Cod [7212] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:15:04] [359/549] Cod [7214] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:15:07] [360/549] Cod [7215] | Local: Hospital Federal Cardoso Fontes -> Prazo definido: 24 horas
+[10:15:10] [361/549] Cod [7216] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:15:13] [362/549] Cod [7217] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:15:16] [363/549] Cod [7218] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:15:20] [365/549] Cod [7220] | Local: Hospital Federal Cardoso Fontes -> Prazo definido: 24 horas
+[10:15:23] [366/549] Cod [7221] | Local: Hospital Federal Cardoso Fontes -> Prazo definido: 24 horas
+[10:15:26] [368/549] Cod [7223] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:15:29] [369/549] Cod [7224] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:15:32] [370/549] Cod [7225] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:15:36] [371/549] Cod [7227] | Local: Hospital Federal Cardoso Fontes -> Prazo definido: 24 horas
+[10:15:39] [372/549] Cod [7228] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:15:51] [398/549] Cod [7285] | Local: Hospital Federal Cardoso Fontes -> Prazo definido: 24 horas
+[10:15:58] [407/549] Cod [7294] | Local: Hospital Federal Cardoso Fontes -> Prazo definido: 24 horas
+[10:16:09] [429/549] Cod [7345] | Local: Hospital Estadual Tavares de Macedo (HETM) -> Prazo definido: 24 horas
+[10:16:34] [490/549] Cod [7541] | Local: Hospital Federal de Ipanema -> Prazo definido: 24 horas
+[10:16:41] [501/549] Cod [7555] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:16:50] [516/549] Cod [7574] | Local: Hospital Federal de Ipanema -> Prazo definido: 24 horas
+[10:16:53] [517/549] Cod [7575] | Local: Hospital Federal de Ipanema -> Prazo definido: 24 horas
+[10:16:56] [518/549] Cod [7576] | Local: Hospital Estadual Tavares de Macedo (HETM) -> Prazo definido: 24 horas
+[10:16:59] [519/549] Cod [7577] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:17:02] [520/549] Cod [7578] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:17:05] [521/549] Cod [7579] | Local: Hospital Estadual Tavares de Macedo (HETM) -> Prazo definido: 24 horas
+[10:17:08] [522/549] Cod [7580] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:17:11] [523/549] Cod [7582] | Local: Hospital Federal de Ipanema -> Prazo definido: 24 horas
+[10:17:15] [524/549] Cod [7583] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:17:17] [525/549] Cod [7584] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:17:20] [526/549] Cod [7585] | Local: Hospital Federal de Ipanema -> Prazo definido: 24 horas
+[10:17:23] [528/549] Cod [7587] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:17:27] [529/549] Cod [7588] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:17:29] [530/549] Cod [7590] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:17:33] [532/549] Cod [7592] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:17:36] [533/549] Cod [7593] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:17:39] [535/549] Cod [7595] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:17:42] [536/549] Cod [7596] | Local: Hospital Federal de Ipanema -> Prazo definido: 24 horas
+[10:17:47] [544/549] Cod [8086] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:17:50] [545/549] Cod [Ana Beatris] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:17:53] [546/549] Cod [Arah 9] | Local: Hospital Federal Cardoso Fontes -> Prazo definido: 24 horas
+[10:17:56] [547/549] Cod [Débora] | Local: São Geraldo (Matriz) -> Prazo definido: 4 horas
+[10:18:00] [549/549] Cod [optplex] | Local: Hospital Federal Cardoso Fontes -> Prazo definido: 24 horas
+[10:18:00] - Concluído! 254 equipamentos de TI atualizados (267 de manutenção ignorados).

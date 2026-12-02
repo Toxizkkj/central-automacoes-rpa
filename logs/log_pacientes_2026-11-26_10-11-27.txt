@@ -1,0 +1,40 @@
+=== INICIO DA EXECUCAO: 26/11/2026 10:11:27 ===
+Modulo: Cadastro de Pacientes (Nutrição)
+=======================================================
+
+[10:11:27] Arquivo de log criado em: log_pacientes_2026-11-26_10-11-27.txt
+[10:11:29] - Planilha lida: 9633 pacientes validos na fila.
+[10:11:30] Efetuando login no sistema...
+[10:11:36] Acessando Cadastro de Pacientes...
+[10:11:39] - Erro principal na linha 2 (608597): Page.fill: Timeout 2000ms exceeded.
+[10:11:41] [2/9633 | Linha 7] Cadastrado: ABALPEVA BATISTA DE SOUZA
+[10:11:47] - Erro principal na linha 8 (ABELARDO MOTTA TREPTE): Page.wait_for_selector: Timeout 5000ms exceeded.
+[10:11:49] - Erro principal na linha 9 (ABIACIRA MOREIRA DOS SANTOS VIEIRA): Page.fill: Timeout 2000ms exceeded.
+[10:11:51] - Erro principal na linha 10 (ABILIO FRANCISCO DOS SANTOS JUNIOR): Page.fill: Timeout 2000ms exceeded.
+[10:11:54] - Erro principal na linha 11 (ABIZAI SIMOES BAPTISTA): Page.fill: Timeout 2000ms exceeded.
+[10:11:56] - Erro principal na linha 12 (ABNER LINO DE OLIVEIRA): Page.fill: Timeout 2000ms exceeded.
+[10:11:58] [8/9633 | Linha 13] Cadastrado: ABNER MONTEIRO
+[10:12:03] - Erro principal na linha 14 (ABRAHÃO FERREIRA SCHRAPETT): Page.wait_for_selector: Timeout 5000ms exceeded.
+[10:12:05] - Erro principal na linha 15 (ACIDELIA ALVES DE ARAÚJO): Page.fill: Timeout 2000ms exceeded.
+[10:12:07] - Erro principal na linha 16 (ACIMELE FRANCILAINE NEVES MARIANO): Page.fill: Timeout 2000ms exceeded.
+[10:12:10] - Erro principal na linha 17 (ADACILEA SILVA): Page.fill: Timeout 2000ms exceeded.
+[10:12:12] - Erro principal na linha 18 (ADAILTON ANTONIO BARBOSA): Page.fill: Timeout 2000ms exceeded.
+[10:12:14] - Erro principal na linha 19 (ADAILTON GALDINO DOS SANTOS): Page.fill: Timeout 2000ms exceeded.
+[10:12:16] - Erro principal na linha 20 (ADAIR JOSE NUNES ROSA): Page.fill: Timeout 2000ms exceeded.
+[10:12:18] [16/9633 | Linha 21] Cadastrado: ADALBERTO LOPES
+[10:12:24] - Erro principal na linha 22 (ADALGIZA MARIA DA SILVA LINO): Page.wait_for_selector: Timeout 5000ms exceeded.
+[10:12:26] [18/9633 | Linha 23] Cadastrado: ADEIR CARLOS
+[10:12:28] - Erro principal na linha 24 (ADEIR CARLOS DOS SANTOS): Page.fill: Timeout 2000ms exceeded.
+[10:12:30] - Erro principal na linha 25 (ADEJAIR JOSE GEVEVIR): Page.fill: Timeout 2000ms exceeded.
+[10:12:33] - Erro principal na linha 26 (ADELAINE MATHIEU ST FLEUR): Page.fill: Timeout 2000ms exceeded.
+[10:12:35] - Erro principal na linha 27 (ADELIA MEDEIROS MOREIRA): Page.fill: Timeout 2000ms exceeded.
+[10:12:37] - Erro principal na linha 28 (ADELIA REGO DA SILVA): Page.fill: Timeout 2000ms exceeded.
+[10:12:39] [24/9633 | Linha 29] Cadastrado: ADELINA FLORESTA  DE MORAES
+[10:12:42] - Erro principal na linha 30 (ADELINO CASSIANO DA SILVA): Page.fill: Timeout 2000ms exceeded.
+[10:12:44] [26/9633 | Linha 31] Cadastrado: ADELIR ALMEIDA DE SOUZA
+[10:12:47] - Erro principal na linha 32 (ADELMIRA NOLETO DA SILVA): Page.fill: Timeout 2000ms exceeded.
+[10:12:49] - Erro principal na linha 33 (ADELSO DO NASCIMENTO): Page.fill: Timeout 2000ms exceeded.
+[10:12:51] - Erro principal na linha 34 (ADEMILDE TOLEDO DA SILVA): Page.fill: Timeout 2000ms exceeded.
+[10:12:54] - Erro principal na linha 35 (ADEMIR ALVES ABREU): Page.fill: Timeout 2000ms exceeded.
+[10:12:56] - Execucao interrompida: navegador fechado.
+[10:12:56] - Execucao finalizada: 6 pacientes cadastrados nesta sessao.

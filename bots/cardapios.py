@@ -261,7 +261,7 @@ def executar_bot_cardapios(texto_bruto, pdf_paths, log_callback, url, usuario, s
             return
 
         if modo_apagar_cardapios:
-            page.click("#cadastro-submenu > li:nth-child(9) > a", no_wait_after=True) 
+            page.click("#cadastro-submenu > li:nth-child(14) > a", no_wait_after=True) 
             page.wait_for_selector("#buscaDieta", state="visible", timeout=45000)
             log_callback("Iniciando MODO DE EXCLUSÃO DE CARDÁPIOS EM MASSA...")
             apagadas = 0
@@ -388,7 +388,7 @@ def executar_bot_cardapios(texto_bruto, pdf_paths, log_callback, url, usuario, s
             page.wait_for_timeout(400)
 
             log_callback(f"[{nome_arquivo_pdf}] FASE 2: Iniciando cadastro dos Cardápios...")
-            page.click("#cadastro-submenu > li:nth-child(9) > a", no_wait_after=True) 
+            page.click("#cadastro-submenu > li:nth-child(14) > a", no_wait_after=True) 
             page.wait_for_selector("#buscaDieta", state="visible", timeout=45000)
             page.wait_for_timeout(1000)
 
@@ -521,7 +521,7 @@ def executar_bot_cardapios(texto_bruto, pdf_paths, log_callback, url, usuario, s
                 page.wait_for_timeout(600)
                 
                 try:
-                    page.click("#cadastro-submenu > li:nth-child(9) > a", no_wait_after=True) 
+                    page.click("#cadastro-submenu > li:nth-child(14) > a", no_wait_after=True) 
                     page.wait_for_selector("#buscaDieta", state="visible", timeout=45000)
                     page.wait_for_timeout(1000)
                 except:

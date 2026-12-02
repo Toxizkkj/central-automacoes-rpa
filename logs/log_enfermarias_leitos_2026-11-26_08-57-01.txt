@@ -1,0 +1,8 @@
+=== INÍCIO DA EXECUÇÃO: 26/11/2026 08:57:01 ===
+Módulo: Cadastro de Enfermarias e Leitos (Nutrição)
+=======================================================
+
+[08:57:01] Arquivo de log criado em: log_enfermarias_leitos_2026-11-26_08-57-01.txt
+[08:57:01] - Planilha lida: 69 enfermarias e 67 enfermarias com leitos.
+[08:57:02] Efetuando login no sistema...
+[08:57:14] - Erro de navegação: não encontrou o menu Cadastro.

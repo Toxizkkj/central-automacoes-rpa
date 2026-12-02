@@ -1,0 +1,34 @@
+=== INICIO DA EXECUCAO: 26/11/2026 10:55:22 ===
+Modulo: Cadastro de Pacientes (Nutrição)
+=======================================================
+
+[10:55:22] Arquivo de log criado em: log_pacientes_2026-11-26_10-55-22.txt
+[10:55:24] - Planilha lida: 9633 pacientes validos na fila.
+[10:55:25] Efetuando login no sistema...
+[10:55:32] Acessando Cadastro de Pacientes...
+[10:55:35] [1/9633 | Linha 2] Cadastrado: 608597
+[10:55:37] [2/9633 | Linha 7] Cadastrado: ABALPEVA BATISTA DE SOUZA
+[10:55:39] [3/9633 | Linha 8] Cadastrado: ABELARDO MOTTA TREPTE
+[10:55:41] [4/9633 | Linha 9] Cadastrado: ABIACIRA MOREIRA DOS SANTOS VIEIRA
+[10:55:42] [5/9633 | Linha 10] Cadastrado: ABILIO FRANCISCO DOS SANTOS JUNIOR
+[10:55:44] [6/9633 | Linha 11] Cadastrado: ABIZAI SIMOES BAPTISTA
+[10:55:46] [7/9633 | Linha 12] Cadastrado: ABNER LINO DE OLIVEIRA
+[10:55:48] [8/9633 | Linha 13] Cadastrado: ABNER MONTEIRO
+[10:55:50] [9/9633 | Linha 14] Cadastrado: ABRAHÃO FERREIRA SCHRAPETT
+[10:55:52] [10/9633 | Linha 15] Cadastrado: ACIDELIA ALVES DE ARAÚJO
+[10:55:54] [11/9633 | Linha 16] Cadastrado: ACIMELE FRANCILAINE NEVES MARIANO
+[10:55:55] [12/9633 | Linha 17] Cadastrado: ADACILEA SILVA
+[10:55:57] [13/9633 | Linha 18] Cadastrado: ADAILTON ANTONIO BARBOSA
+[10:55:59] [14/9633 | Linha 19] Cadastrado: ADAILTON GALDINO DOS SANTOS
+[10:56:01] [15/9633 | Linha 20] Cadastrado: ADAIR JOSE NUNES ROSA
+[10:56:03] [16/9633 | Linha 21] Cadastrado: ADALBERTO LOPES
+[10:56:05] [17/9633 | Linha 22] Cadastrado: ADALGIZA MARIA DA SILVA LINO
+[10:56:07] [18/9633 | Linha 23] Cadastrado: ADEIR CARLOS
+[10:56:09] [19/9633 | Linha 24] Cadastrado: ADEIR CARLOS DOS SANTOS
+[10:56:11] [20/9633 | Linha 25] Cadastrado: ADEJAIR JOSE GEVEVIR
+[10:56:13] [21/9633 | Linha 26] Cadastrado: ADELAINE MATHIEU ST FLEUR
+[10:56:15] [22/9633 | Linha 27] Cadastrado: ADELIA MEDEIROS MOREIRA
+[10:56:17] [23/9633 | Linha 28] Cadastrado: ADELIA REGO DA SILVA
+[10:56:19] [24/9633 | Linha 29] Cadastrado: ADELINA FLORESTA  DE MORAES
+[10:56:20] - Execucao interrompida: navegador fechado.
+[10:56:20] - Execucao finalizada: 24 pacientes cadastrados nesta sessao.

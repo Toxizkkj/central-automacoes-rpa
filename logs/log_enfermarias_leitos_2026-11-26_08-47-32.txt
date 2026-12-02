@@ -1,0 +1,58 @@
+=== INÍCIO DA EXECUÇÃO: 26/11/2026 08:47:32 ===
+Módulo: Cadastro de Enfermarias e Leitos (Nutrição)
+=======================================================
+
+[08:47:32] Arquivo de log criado em: log_enfermarias_leitos_2026-11-26_08-47-32.txt
+[08:47:32] - Planilha lida: 69 enfermarias encontradas e 67 enfermarias com leitos vinculados.
+[08:47:35] Efetuando login no sistema...
+[08:47:41] FASE 1: Acessando Cadastro de Enfermarias...
+[08:48:03]  > Enfermaria cadastrada: [401]
+[08:48:03]  - Erro ao cadastrar enfermaria [402]: Page.click: Target page, context or browser has been closed
+[08:48:03]  - Erro ao cadastrar enfermaria [403]: Page.click: Target page, context or browser has been closed
+[08:48:03]  - Erro ao cadastrar enfermaria [404]: Page.click: Target page, context or browser has been closed
+[08:48:03]  - Erro ao cadastrar enfermaria [405]: Page.click: Target page, context or browser has been closed
+[08:48:03]  - Erro ao cadastrar enfermaria [406]: Page.click: Target page, context or browser has been closed
+[08:48:03]  - Erro ao cadastrar enfermaria [407]: Page.click: Target page, context or browser has been closed
+[08:48:03]  - Erro ao cadastrar enfermaria [408]: Page.click: Target page, context or browser has been closed
+[08:48:03]  - Erro ao cadastrar enfermaria [409]: Page.click: Target page, context or browser has been closed
+[08:48:04]  - Erro ao cadastrar enfermaria [410]: Page.click: Target page, context or browser has been closed
+[08:48:04]  - Erro ao cadastrar enfermaria [411]: Page.click: Target page, context or browser has been closed
+[08:48:04]  - Erro ao cadastrar enfermaria [412]: Page.click: Target page, context or browser has been closed
+[08:48:04]  - Erro ao cadastrar enfermaria [413]: Page.click: Target page, context or browser has been closed
+[08:48:04]  - Erro ao cadastrar enfermaria [414]: Page.click: Target page, context or browser has been closed
+[08:48:04]  - Erro ao cadastrar enfermaria [415]: Page.click: Target page, context or browser has been closed
+[08:48:04]  - Erro ao cadastrar enfermaria [416]: Page.click: Target page, context or browser has been closed
+[08:48:04]  - Erro ao cadastrar enfermaria [417]: Page.click: Target page, context or browser has been closed
+[08:48:04]  - Erro ao cadastrar enfermaria [418]: Page.click: Target page, context or browser has been closed
+[08:48:04]  - Erro ao cadastrar enfermaria [419]: Page.click: Target page, context or browser has been closed
+[08:48:04]  - Erro ao cadastrar enfermaria [420]: Page.click: Target page, context or browser has been closed
+[08:48:04]  - Erro ao cadastrar enfermaria [421]: Page.click: Target page, context or browser has been closed
+[08:48:04]  - Erro ao cadastrar enfermaria [422]: Page.click: Target page, context or browser has been closed
+[08:48:04]  - Erro ao cadastrar enfermaria [423]: Page.click: Target page, context or browser has been closed
+[08:48:04]  - Erro ao cadastrar enfermaria [424]: Page.click: Target page, context or browser has been closed
+[08:48:04]  - Erro ao cadastrar enfermaria [425]: Page.click: Target page, context or browser has been closed
+[08:48:04]  - Erro ao cadastrar enfermaria [CORREDOR A]: Page.click: Target page, context or browser has been closed
+[08:48:04]  - Erro ao cadastrar enfermaria [501]: Page.click: Target page, context or browser has been closed
+[08:48:04]  - Erro ao cadastrar enfermaria [502]: Page.click: Target page, context or browser has been closed
+[08:48:04]  - Erro ao cadastrar enfermaria [503]: Page.click: Target page, context or browser has been closed
+[08:48:04]  - Erro ao cadastrar enfermaria [504]: Page.click: Target page, context or browser has been closed
+[08:48:04]  - Erro ao cadastrar enfermaria [505]: Page.click: Target page, context or browser has been closed
+[08:48:04]  - Erro ao cadastrar enfermaria [506]: Page.click: Target page, context or browser has been closed
+[08:48:04]  - Erro ao cadastrar enfermaria [507]: Page.click: Target page, context or browser has been closed
+[08:48:04]  - Erro ao cadastrar enfermaria [508]: Page.click: Target page, context or browser has been closed
+[08:48:04]  - Erro ao cadastrar enfermaria [509]: Page.click: Target page, context or browser has been closed
+[08:48:04]  - Erro ao cadastrar enfermaria [510]: Page.click: Target page, context or browser has been closed
+[08:48:04]  - Erro ao cadastrar enfermaria [CORREDOR B]: Page.click: Target page, context or browser has been closed
+[08:48:04]  - Erro ao cadastrar enfermaria [604]: Page.click: Target page, context or browser has been closed
+[08:48:04]  - Erro ao cadastrar enfermaria [605]: Page.click: Target page, context or browser has been closed
+[08:48:04]  - Erro ao cadastrar enfermaria [609]: Page.click: Target page, context or browser has been closed
+[08:48:04]  - Erro ao cadastrar enfermaria [612]: Page.click: Target page, context or browser has been closed
+[08:48:04]  - Erro ao cadastrar enfermaria [613]: Page.click: Target page, context or browser has been closed
+[08:48:04]  - Erro ao cadastrar enfermaria [100]: Page.click: Target page, context or browser has been closed
+[08:48:04]  - Erro ao cadastrar enfermaria [626]: Page.click: Target page, context or browser has been closed
+[08:48:04]  - Erro ao cadastrar enfermaria [520]: Page.click: Target page, context or browser has been closed
+[08:48:04]  - Erro ao cadastrar enfermaria [ONCOLOGIA]: Page.click: Target page, context or browser has been closed
+[08:48:04]  - Erro ao cadastrar enfermaria [EMERGENCIA]: Page.click: Target page, context or browser has been closed
+[08:48:04] - FASE 1 concluída: 1 enfermarias cadastradas (22 puladas conforme regra).
+[08:48:04] FASE 2: Acessando Cadastro de Leitos...
+[08:48:04] - Erro durante a execução: Page.click: Target page, context or browser has been closed

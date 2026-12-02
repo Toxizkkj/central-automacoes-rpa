@@ -1,0 +1,84 @@
+=== INÍCIO DA EXECUÇÃO: 26/11/2026 08:48:47 ===
+Módulo: Cadastro de Enfermarias e Leitos (Nutrição)
+=======================================================
+
+[08:48:47] Arquivo de log criado em: log_enfermarias_leitos_2026-11-26_08-48-47.txt
+[08:48:47] - Planilha lida: 69 enfermarias encontradas e 67 enfermarias com leitos vinculados.
+[08:48:48] Efetuando login no sistema...
+[08:48:54] FASE 1: Acessando Cadastro de Enfermarias...
+[08:49:25]  > Enfermaria cadastrada: [401]
+[08:49:29]  - Erro ao cadastrar enfermaria [402]: Page.click: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("body > main > div.enf-cadastro > div.toolbar > button")
+    - locator resolved to <button type="button" onclick="abrirEnfermaria()" class="btn btn-primary btn-sm">…</button>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div id="modalOverlay" class="modal-overlay" onclick="if(event.target===this)fecharModal()">…</div> intercepts pointer events
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div id="modalOverlay" class="modal-overlay" onclick="if(event.target===this)fecharModal()">…</div> intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    7 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div id="modalOverlay" class="modal-overlay" onclick="if(event.target===this)fecharModal()">…</div> intercepts pointer events
+    - retrying click action
+      - waiting 500ms
+
+[08:49:29]  - Erro ao cadastrar enfermaria [403]: Page.click: Target page, context or browser has been closed
+[08:49:29]  - Erro ao cadastrar enfermaria [404]: Page.click: Target page, context or browser has been closed
+[08:49:29]  - Erro ao cadastrar enfermaria [405]: Page.click: Target page, context or browser has been closed
+[08:49:30]  - Erro ao cadastrar enfermaria [406]: Page.click: Target page, context or browser has been closed
+[08:49:30]  - Erro ao cadastrar enfermaria [407]: Page.click: Target page, context or browser has been closed
+[08:49:30]  - Erro ao cadastrar enfermaria [408]: Page.click: Target page, context or browser has been closed
+[08:49:30]  - Erro ao cadastrar enfermaria [409]: Page.click: Target page, context or browser has been closed
+[08:49:30]  - Erro ao cadastrar enfermaria [410]: Page.click: Target page, context or browser has been closed
+[08:49:30]  - Erro ao cadastrar enfermaria [411]: Page.click: Target page, context or browser has been closed
+[08:49:30]  - Erro ao cadastrar enfermaria [412]: Page.click: Target page, context or browser has been closed
+[08:49:30]  - Erro ao cadastrar enfermaria [413]: Page.click: Target page, context or browser has been closed
+[08:49:30]  - Erro ao cadastrar enfermaria [414]: Page.click: Target page, context or browser has been closed
+[08:49:30]  - Erro ao cadastrar enfermaria [415]: Page.click: Target page, context or browser has been closed
+[08:49:30]  - Erro ao cadastrar enfermaria [416]: Page.click: Target page, context or browser has been closed
+[08:49:30]  - Erro ao cadastrar enfermaria [417]: Page.click: Target page, context or browser has been closed
+[08:49:30]  - Erro ao cadastrar enfermaria [418]: Page.click: Target page, context or browser has been closed
+[08:49:30]  - Erro ao cadastrar enfermaria [419]: Page.click: Target page, context or browser has been closed
+[08:49:30]  - Erro ao cadastrar enfermaria [420]: Page.click: Target page, context or browser has been closed
+[08:49:30]  - Erro ao cadastrar enfermaria [421]: Page.click: Target page, context or browser has been closed
+[08:49:30]  - Erro ao cadastrar enfermaria [422]: Page.click: Target page, context or browser has been closed
+[08:49:30]  - Erro ao cadastrar enfermaria [423]: Page.click: Target page, context or browser has been closed
+[08:49:30]  - Erro ao cadastrar enfermaria [424]: Page.click: Target page, context or browser has been closed
+[08:49:30]  - Erro ao cadastrar enfermaria [425]: Page.click: Target page, context or browser has been closed
+[08:49:30]  - Erro ao cadastrar enfermaria [CORREDOR A]: Page.click: Target page, context or browser has been closed
+[08:49:30]  - Erro ao cadastrar enfermaria [501]: Page.click: Target page, context or browser has been closed
+[08:49:30]  - Erro ao cadastrar enfermaria [502]: Page.click: Target page, context or browser has been closed
+[08:49:30]  - Erro ao cadastrar enfermaria [503]: Page.click: Target page, context or browser has been closed
+[08:49:30]  - Erro ao cadastrar enfermaria [504]: Page.click: Target page, context or browser has been closed
+[08:49:30]  - Erro ao cadastrar enfermaria [505]: Page.click: Target page, context or browser has been closed
+[08:49:30]  - Erro ao cadastrar enfermaria [506]: Page.click: Target page, context or browser has been closed
+[08:49:30]  - Erro ao cadastrar enfermaria [507]: Page.click: Target page, context or browser has been closed
+[08:49:30]  - Erro ao cadastrar enfermaria [508]: Page.click: Target page, context or browser has been closed
+[08:49:30]  - Erro ao cadastrar enfermaria [509]: Page.click: Target page, context or browser has been closed
+[08:49:30]  - Erro ao cadastrar enfermaria [510]: Page.click: Target page, context or browser has been closed
+[08:49:30]  - Erro ao cadastrar enfermaria [CORREDOR B]: Page.click: Target page, context or browser has been closed
+[08:49:30]  - Erro ao cadastrar enfermaria [604]: Page.click: Target page, context or browser has been closed
+[08:49:30]  - Erro ao cadastrar enfermaria [605]: Page.click: Target page, context or browser has been closed
+[08:49:30]  - Erro ao cadastrar enfermaria [609]: Page.click: Target page, context or browser has been closed
+[08:49:30]  - Erro ao cadastrar enfermaria [612]: Page.click: Target page, context or browser has been closed
+[08:49:30]  - Erro ao cadastrar enfermaria [613]: Page.click: Target page, context or browser has been closed
+[08:49:30]  - Erro ao cadastrar enfermaria [100]: Page.click: Target page, context or browser has been closed
+[08:49:30]  - Erro ao cadastrar enfermaria [626]: Page.click: Target page, context or browser has been closed
+[08:49:30]  - Erro ao cadastrar enfermaria [520]: Page.click: Target page, context or browser has been closed
+[08:49:30]  - Erro ao cadastrar enfermaria [ONCOLOGIA]: Page.click: Target page, context or browser has been closed
+[08:49:30]  - Erro ao cadastrar enfermaria [EMERGENCIA]: Page.click: Target page, context or browser has been closed
+[08:49:30] - FASE 1 concluída: 1 enfermarias cadastradas (22 puladas conforme regra).
+[08:49:30] FASE 2: Acessando Cadastro de Leitos...
+[08:49:30] - Erro durante a execução: Page.click: Target page, context or browser has been closed

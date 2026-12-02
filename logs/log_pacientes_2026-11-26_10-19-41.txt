@@ -1,0 +1,28 @@
+=== INICIO DA EXECUCAO: 26/11/2026 10:19:41 ===
+Modulo: Cadastro de Pacientes (Nutrição)
+=======================================================
+
+[10:19:41] Arquivo de log criado em: log_pacientes_2026-11-26_10-19-41.txt
+[10:19:43] - Planilha lida: 9633 pacientes validos na fila.
+[10:19:44] Efetuando login no sistema...
+[10:19:50] Acessando Cadastro de Pacientes...
+[10:19:53] - Erro principal na linha 2 (608597): Page.fill: Timeout 2000ms exceeded.
+[10:19:55] [2/9633 | Linha 7] Cadastrado: ABALPEVA BATISTA DE SOUZA
+[10:20:00] - Erro principal na linha 8 (ABELARDO MOTTA TREPTE): Page.wait_for_selector: Timeout 5000ms exceeded.
+[10:20:02] - Erro principal na linha 9 (ABIACIRA MOREIRA DOS SANTOS VIEIRA): Page.fill: Timeout 2000ms exceeded.
+[10:20:04] - Erro principal na linha 10 (ABILIO FRANCISCO DOS SANTOS JUNIOR): Page.fill: Timeout 2000ms exceeded.
+[10:20:06] - Erro principal na linha 11 (ABIZAI SIMOES BAPTISTA): Page.fill: Timeout 2000ms exceeded.
+[10:20:09] - Erro principal na linha 12 (ABNER LINO DE OLIVEIRA): Page.fill: Timeout 2000ms exceeded.
+[10:20:10] [8/9633 | Linha 13] Cadastrado: ABNER MONTEIRO
+[10:20:15] - Erro principal na linha 14 (ABRAHÃO FERREIRA SCHRAPETT): Page.wait_for_selector: Timeout 5000ms exceeded.
+[10:20:17] - Erro principal na linha 15 (ACIDELIA ALVES DE ARAÚJO): Page.fill: Timeout 2000ms exceeded.
+[10:20:20] - Erro principal na linha 16 (ACIMELE FRANCILAINE NEVES MARIANO): Page.fill: Timeout 2000ms exceeded.
+[10:20:22] - Erro principal na linha 17 (ADACILEA SILVA): Page.fill: Timeout 2000ms exceeded.
+[10:20:24] - Erro principal na linha 18 (ADAILTON ANTONIO BARBOSA): Page.fill: Timeout 2000ms exceeded.
+[10:20:26] - Erro principal na linha 19 (ADAILTON GALDINO DOS SANTOS): Page.fill: Timeout 2000ms exceeded.
+[10:20:29] - Erro principal na linha 20 (ADAIR JOSE NUNES ROSA): Page.fill: Timeout 2000ms exceeded.
+[10:20:30] [16/9633 | Linha 21] Cadastrado: ADALBERTO LOPES
+[10:20:35] - Erro principal na linha 22 (ADALGIZA MARIA DA SILVA LINO): Page.wait_for_selector: Timeout 5000ms exceeded.
+[10:20:37] [18/9633 | Linha 23] Cadastrado: ADEIR CARLOS
+[10:20:39] - Execucao interrompida: navegador fechado.
+[10:20:39] - Execucao finalizada: 4 pacientes cadastrados nesta sessao.

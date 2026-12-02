@@ -1,0 +1,16 @@
+=== INICIO DA EXECUCAO: 26/11/2026 10:06:56 ===
+Modulo: Cadastro de Pacientes (Nutrição)
+=======================================================
+
+[10:06:56] Arquivo de log criado em: log_pacientes_2026-11-26_10-06-56.txt
+[10:06:58] - Planilha lida: 9633 pacientes validos na fila.
+[10:06:59] Efetuando login no sistema...
+[10:07:06] Acessando Cadastro de Pacientes...
+[10:07:09] - Erro principal na linha 2 (608597): Page.fill: Timeout 2000ms exceeded.
+[10:07:14] [2/9633 | Linha 7] Cadastrado: ABALPEVA BATISTA DE SOUZA
+[10:07:16] - Erro principal na linha 8 (ABELARDO MOTTA TREPTE): Page.fill: Timeout 2000ms exceeded.
+[10:07:18] - Erro principal na linha 9 (ABIACIRA MOREIRA DOS SANTOS VIEIRA): Page.fill: Timeout 2000ms exceeded.
+[10:07:21] - Erro principal na linha 10 (ABILIO FRANCISCO DOS SANTOS JUNIOR): Page.fill: Timeout 2000ms exceeded.
+[10:07:23] - Erro principal na linha 11 (ABIZAI SIMOES BAPTISTA): Page.fill: Timeout 2000ms exceeded.
+[10:07:23] - Execucao interrompida: navegador fechado.
+[10:07:23] - Execucao finalizada: 1 pacientes cadastrados nesta sessao.

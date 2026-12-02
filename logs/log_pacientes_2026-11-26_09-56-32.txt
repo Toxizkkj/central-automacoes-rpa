@@ -1,0 +1,214 @@
+=== INICIO DA EXECUCAO: 26/11/2026 09:56:32 ===
+Modulo: Cadastro de Pacientes (Nutrição)
+=======================================================
+
+[09:56:32] Arquivo de log criado em: log_pacientes_2026-11-26_09-56-32.txt
+[09:56:34] - Planilha lida: 9633 pacientes validos (4 com '?' ignorados).
+[09:56:35] Efetuando login no sistema...
+[09:56:42] Acessando Cadastro de Pacientes...
+[09:57:13] [1/9633 | Linha 2] Erro ao cadastrar [608597]: Page.fill: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#f-idade")
+    - locator resolved to <input readonly id="f-idade" class="form-control"/>
+    - fill("72")
+  - attempting fill action
+    2 × waiting for element to be visible, enabled and editable
+      - element is not editable
+    - retrying fill action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and editable
+      - element is not editable
+    - retrying fill action
+      - waiting 100ms
+    59 × waiting for element to be visible, enabled and editable
+       - element is not editable
+     - retrying fill action
+       - waiting 500ms
+
+[09:57:17] [2/9633 | Linha 7] Cadastrado: ABALPEVA BATISTA DE SOUZA (Pront: 0000660576 | Clin: ORTOPEDIA | Enf: 601)
+[09:57:22] [3/9633 | Linha 8] Erro ao cadastrar [ABELARDO MOTTA TREPTE]: Page.click: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator("body > main > div.paciente-cadastro > div.toolbar > button")
+    - locator resolved to <button type="button" class="btn btn-primary btn-sm" onclick="abrirPopupPaciente()">…</button>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div id="modalOverlay" class="modal-overlay" onclick="if(event.target===this)fecharModal()">…</div> intercepts pointer events
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div id="modalOverlay" class="modal-overlay" onclick="if(event.target===this)fecharModal()">…</div> intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    9 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div id="modalOverlay" class="modal-overlay" onclick="if(event.target===this)fecharModal()">…</div> intercepts pointer events
+    - retrying click action
+      - waiting 500ms
+
+[09:57:27] [4/9633 | Linha 9] Erro ao cadastrar [ABIACIRA MOREIRA DOS SANTOS VIEIRA]: Page.click: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator("body > main > div.paciente-cadastro > div.toolbar > button")
+    - locator resolved to <button type="button" class="btn btn-primary btn-sm" onclick="abrirPopupPaciente()">…</button>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div id="modalOverlay" class="modal-overlay" onclick="if(event.target===this)fecharModal()">…</div> intercepts pointer events
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div id="modalOverlay" class="modal-overlay" onclick="if(event.target===this)fecharModal()">…</div> intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    10 × waiting for element to be visible, enabled and stable
+       - element is visible, enabled and stable
+       - scrolling into view if needed
+       - done scrolling
+       - <div id="modalOverlay" class="modal-overlay" onclick="if(event.target===this)fecharModal()">…</div> intercepts pointer events
+     - retrying click action
+       - waiting 500ms
+
+[09:57:32] [5/9633 | Linha 10] Erro ao cadastrar [ABILIO FRANCISCO DOS SANTOS JUNIOR]: Page.click: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator("body > main > div.paciente-cadastro > div.toolbar > button")
+    - locator resolved to <button type="button" class="btn btn-primary btn-sm" onclick="abrirPopupPaciente()">…</button>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div id="modalOverlay" class="modal-overlay" onclick="if(event.target===this)fecharModal()">…</div> intercepts pointer events
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div id="modalOverlay" class="modal-overlay" onclick="if(event.target===this)fecharModal()">…</div> intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    9 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div id="modalOverlay" class="modal-overlay" onclick="if(event.target===this)fecharModal()">…</div> intercepts pointer events
+    - retrying click action
+      - waiting 500ms
+
+[09:57:36] [6/9633 | Linha 11] Erro ao cadastrar [ABIZAI SIMOES BAPTISTA]: Page.click: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("body > main > div.paciente-cadastro > div.toolbar > button")
+    - locator resolved to <button type="button" class="btn btn-primary btn-sm" onclick="abrirPopupPaciente()">…</button>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div id="modalOverlay" class="modal-overlay" onclick="if(event.target===this)fecharModal()">…</div> intercepts pointer events
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div id="modalOverlay" class="modal-overlay" onclick="if(event.target===this)fecharModal()">…</div> intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    7 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div id="modalOverlay" class="modal-overlay" onclick="if(event.target===this)fecharModal()">…</div> intercepts pointer events
+    - retrying click action
+      - waiting 500ms
+
+[09:57:36] [7/9633 | Linha 12] Erro ao cadastrar [ABNER LINO DE OLIVEIRA]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:36] [8/9633 | Linha 13] Erro ao cadastrar [ABNER MONTEIRO]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:36] [9/9633 | Linha 14] Erro ao cadastrar [ABRAHÃO FERREIRA SCHRAPETT]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:36] [10/9633 | Linha 15] Erro ao cadastrar [ACIDELIA ALVES DE ARAÚJO]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:36] [11/9633 | Linha 16] Erro ao cadastrar [ACIMELE FRANCILAINE NEVES MARIANO]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:36] [12/9633 | Linha 17] Erro ao cadastrar [ADACILEA SILVA]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:36] [13/9633 | Linha 18] Erro ao cadastrar [ADAILTON ANTONIO BARBOSA]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:36] [14/9633 | Linha 19] Erro ao cadastrar [ADAILTON GALDINO DOS SANTOS]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:36] [15/9633 | Linha 20] Erro ao cadastrar [ADAIR JOSE NUNES ROSA]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:36] [16/9633 | Linha 21] Erro ao cadastrar [ADALBERTO LOPES]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:36] [17/9633 | Linha 22] Erro ao cadastrar [ADALGIZA MARIA DA SILVA LINO]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:36] [18/9633 | Linha 23] Erro ao cadastrar [ADEIR CARLOS]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:36] [19/9633 | Linha 24] Erro ao cadastrar [ADEIR CARLOS DOS SANTOS]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:36] [20/9633 | Linha 25] Erro ao cadastrar [ADEJAIR JOSE GEVEVIR]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:36] [21/9633 | Linha 26] Erro ao cadastrar [ADELAINE MATHIEU ST FLEUR]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:36] [22/9633 | Linha 27] Erro ao cadastrar [ADELIA MEDEIROS MOREIRA]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:36] [23/9633 | Linha 28] Erro ao cadastrar [ADELIA REGO DA SILVA]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:36] [24/9633 | Linha 29] Erro ao cadastrar [ADELINA FLORESTA  DE MORAES]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:36] [25/9633 | Linha 30] Erro ao cadastrar [ADELINO CASSIANO DA SILVA]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:36] [26/9633 | Linha 31] Erro ao cadastrar [ADELIR ALMEIDA DE SOUZA]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:36] [27/9633 | Linha 32] Erro ao cadastrar [ADELMIRA NOLETO DA SILVA]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:36] [28/9633 | Linha 33] Erro ao cadastrar [ADELSO DO NASCIMENTO]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:36] [29/9633 | Linha 34] Erro ao cadastrar [ADEMILDE TOLEDO DA SILVA]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:36] [30/9633 | Linha 35] Erro ao cadastrar [ADEMIR ALVES ABREU]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:36] [31/9633 | Linha 36] Erro ao cadastrar [ADEMIR ALVES DE OLIVEIRA]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:36] [32/9633 | Linha 37] Erro ao cadastrar [ADEMIR BELEI]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:36] [33/9633 | Linha 38] Erro ao cadastrar [ADEMIR BERRIEL GOMES]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:36] [34/9633 | Linha 39] Erro ao cadastrar [ADEMIR CAETANO DA SILVA]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:36] [35/9633 | Linha 40] Erro ao cadastrar [ADEMIR COUTINHO XAVIER]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:36] [36/9633 | Linha 41] Erro ao cadastrar [ADEMIR DA CONCEÇÃO]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [37/9633 | Linha 42] Erro ao cadastrar [ADEMIR FERREIRA DA SILVA]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [38/9633 | Linha 43] Erro ao cadastrar [ADEMIR FRANCISCO BARBOSA]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [39/9633 | Linha 44] Erro ao cadastrar [ADEMIR FRANCISCO VARANDA]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [40/9633 | Linha 45] Erro ao cadastrar [ADEMIR JOSE DE FRANÇA]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [41/9633 | Linha 46] Erro ao cadastrar [ADEMIR OLIVEIRA DOS SANTOS]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [42/9633 | Linha 47] Erro ao cadastrar [ADEMIR PAZ DE SOUZA]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [43/9633 | Linha 48] Erro ao cadastrar [ADENILSE BISPO DE JESUS]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [44/9633 | Linha 49] Erro ao cadastrar [ADENILSON FRANCISCO DA SILVA]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [45/9633 | Linha 50] Erro ao cadastrar [ADENILZA CARMO]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [46/9633 | Linha 51] Erro ao cadastrar [ADENIR PATRICIO DE SOUZA]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [47/9633 | Linha 52] Erro ao cadastrar [ADENIR VELOSO RODRIGUES]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [48/9633 | Linha 53] Erro ao cadastrar [ADHERBAL DO NASCIMENTO BARBOSA JUNIOR]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [49/9633 | Linha 54] Erro ao cadastrar [ADILSON ALVES]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [50/9633 | Linha 55] Erro ao cadastrar [ADILSON ALVES]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [51/9633 | Linha 56] Erro ao cadastrar [ADILSON BELMIRO COSTA]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [52/9633 | Linha 57] Erro ao cadastrar [ADILSON DE ANDRADE GOMES]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [53/9633 | Linha 58] Erro ao cadastrar [ADILSON DE OLIVEIRA BASILIO]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [54/9633 | Linha 59] Erro ao cadastrar [ADILSON DE OLIVEIRA SILVA]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [55/9633 | Linha 60] Erro ao cadastrar [ADILSON DOS SANTOS]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [56/9633 | Linha 61] Erro ao cadastrar [ADILSON FERNANDES]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [57/9633 | Linha 62] Erro ao cadastrar [ADILSON JOSE JACOB]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [58/9633 | Linha 63] Erro ao cadastrar [ADILSON LIMA DO NASCIMENTO]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [59/9633 | Linha 64] Erro ao cadastrar [ADILSON MARIANO MOREIRA]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [60/9633 | Linha 65] Erro ao cadastrar [ADILSON MARTINS FERREIRA]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [61/9633 | Linha 66] Erro ao cadastrar [ADILSON MATIAS DE CARVALHO]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [62/9633 | Linha 67] Erro ao cadastrar [ADILSON SANTOS DA SILVEIRA]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [63/9633 | Linha 68] Erro ao cadastrar [ADIMAR SILVEIRA GARCIA]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [64/9633 | Linha 69] Erro ao cadastrar [ADIR DE PAULA DIAS GOMES]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [65/9633 | Linha 70] Erro ao cadastrar [ADIRENE MARIA DE SOUSA]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [66/9633 | Linha 71] Erro ao cadastrar [ADJANE APOLONIA FERNANDES]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [67/9633 | Linha 72] Erro ao cadastrar [ADNA ANGELICA SOBRIANO DA SILVA]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [68/9633 | Linha 73] Erro ao cadastrar [ADNALDO SILVA]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [69/9633 | Linha 74] Erro ao cadastrar [ADOLFO EDUARDO BATISTA DE FIGUEIREDO]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [70/9633 | Linha 75] Erro ao cadastrar [ADOLFO VENTURY BROCK]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [71/9633 | Linha 76] Erro ao cadastrar [ADRIANA ALVES DA SILVA]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [72/9633 | Linha 77] Erro ao cadastrar [ADRIANA ANCHIETA]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [73/9633 | Linha 78] Erro ao cadastrar [ADRIANA BARRETO DOS SANTOS]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [74/9633 | Linha 79] Erro ao cadastrar [ADRIANA BATISTA]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [75/9633 | Linha 80] Erro ao cadastrar [ADRIANA BRAGA DA SILVA]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [76/9633 | Linha 81] Erro ao cadastrar [ADRIANA CAETANO DE CARVALHO]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [77/9633 | Linha 82] Erro ao cadastrar [ADRIANA CAMARINHO PINHEIRO]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [78/9633 | Linha 83] Erro ao cadastrar [ADRIANA CANDIDA PEREIRA]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [79/9633 | Linha 84] Erro ao cadastrar [ADRIANA CARLA DE REZENDE SANTOS GONCALVES]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [80/9633 | Linha 85] Erro ao cadastrar [ADRIANA CHAVES DA SILVA]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [81/9633 | Linha 86] Erro ao cadastrar [ADRIANA CRESPO GUIMARAES]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [82/9633 | Linha 87] Erro ao cadastrar [ADRIANA CRISTINA DA COSTA]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [83/9633 | Linha 88] Erro ao cadastrar [ADRIANA DA CONCEIÇÃO GONÇALVES]: Page.wait_for_selector: Target page, context or browser has been closed
+[09:57:37] [84/9633 | Linha 89] Erro ao cadastrar [ADRIANA DA COSTA BARBOSA OLIVEIRA]: Page.wait_for_selector: Target page, context or browser has been closed

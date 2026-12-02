@@ -1,0 +1,15 @@
+=== INICIO DA EXECUCAO: 26/11/2026 10:01:07 ===
+Modulo: Cadastro de Pacientes (Nutrição)
+=======================================================
+
+[10:01:07] Arquivo de log criado em: log_pacientes_2026-11-26_10-01-07.txt
+[10:01:09] - Planilha lida: 9633 pacientes validos na fila.
+[10:01:10] Efetuando login no sistema...
+[10:01:15] Acessando Cadastro de Pacientes...
+[10:01:46] - Erro principal na linha 2 (608597): Page.fill: Timeout 30000ms exceeded.
+[10:01:50] [2/9633 | Linha 7] Cadastrado: ABALPEVA BATISTA DE SOUZA
+[10:01:55] - Erro principal na linha 8 (ABELARDO MOTTA TREPTE): Page.wait_for_selector: Timeout 5000ms exceeded.
+[10:02:26] - Erro principal na linha 9 (ABIACIRA MOREIRA DOS SANTOS VIEIRA): Page.fill: Timeout 30000ms exceeded.
+[10:02:56] - Erro principal na linha 10 (ABILIO FRANCISCO DOS SANTOS JUNIOR): Page.fill: Timeout 30000ms exceeded.
+[10:03:11] - Execucao interrompida: navegador fechado.
+[10:03:11] - Execucao finalizada: 1 pacientes cadastrados nesta sessao.
